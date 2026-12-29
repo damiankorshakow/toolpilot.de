@@ -1,0 +1,37 @@
+TOOLPILOT – STARTPAKET
+======================
+
+INHALT
+- index.html: Startseite
+- artikel/: drei fertige Einsteigerartikel
+- toolpilot-startcheckliste.pdf: kostenloser Download
+- impressum.html / datenschutz.html / kontakt.html: Platzhalter, NICHT veröffentlichungsfertig
+- social_posts.txt: erste faceless Posts
+- 30_tage_plan.txt: Startplan
+
+WEBSITE MIT 0 EURO VERÖFFENTLICHEN
+1. Erstelle ein kostenloses GitHub-Konto.
+2. Lege ein öffentliches Repository namens toolpilot an.
+3. Lade ALLE Dateien und Ordner aus diesem Paket hoch (Upload files).
+4. Öffne Settings > Pages.
+5. Wähle Deploy from a branch, Branch main, Folder /(root), Save.
+6. GitHub zeigt dir nach dem Veröffentlichen die Website-Adresse an.
+Hinweis: Kostenlose Hosting-Angebote und Bedingungen können sich ändern. Prüfe vor Veröffentlichung die aktuellen Nutzungsbedingungen.
+
+VOR DEM LIVEGANG
+- Prüfe, ob der Markenname ToolPilot und die gewünschte Domain/Handles frei und markenrechtlich nutzbar sind.
+- Ersetze alle Platzhalter auf Impressum, Datenschutz und Kontakt. Nicht mit Fantasiedaten veröffentlichen.
+- Geschäftliche Websites in Deutschland benötigen regelmäßig ein Impressum; § 5 DDG verlangt u.a. Name, Anschrift und Kontaktangaben. Lass die konkrete Umsetzung prüfen.
+- Affiliate-Links erst nach Annahme durch Partnerprogramme einfügen. Kennzeichne Werbung/Provisionen klar.
+- Canva: Das offizielle Canvassador-Programm ist laut Canva derzeit für Bewerbungen geschlossen; plane nicht mit Canva-Provisionen.
+- Keine falschen Testberichte oder erfundenen persönlichen Erfahrungen veröffentlichen. Teste Tools selbst und aktualisiere Inhalte.
+- Prüfe Nutzungsrechte für Logos, Screenshots, Bilder und Schriften.
+- Für digitale Verkäufe: Plattformgebühren, Widerrufs-/Verbraucherpflichten und Steuerpflichten prüfen.
+
+MONETARISIERUNG
+A) Affiliate-Links: Bewirb dich bei passenden Software-Partnerprogrammen (z.B. über die offiziellen Partnerseiten der Anbieter oder Netzwerke). Erst nach Freigabe echte Links eintragen.
+B) Digitales Produkt: Erstelle aus Checklisten/Prompt-Vorlagen ein eigenes kleines Starterpaket und verkaufe es über einen Anbieter ohne Monatsgebühr, z.B. Gumroad. Gebühren fallen pro Verkauf an.
+C) Später: Newsletter nur mit sauberer Einwilligung und passender Datenschutzerklärung.
+
+WICHTIG
+Keine Einnahmen garantiert. Reichweite und Verkäufe können Wochen oder Monate brauchen.
